@@ -65,8 +65,3 @@ Before public release, confirm dataset/image publication rights and remove or ma
 کلاس صفر و حروف، تشخیص محل پلاک از تصویر خودرو، اصلاح پرسپکتیو و ارزیابی مستقل در سطح پلاک پیاده‌سازی نشده‌اند. آستانه‌ها تجربی‌اند و ممکن است حروف یا مرزها اشتباه شناسایی شوند. منبع و مجوز انتشار دیتاست و اطلاعات گروه‌بندی پلاک‌های مبدا مشخص نیست. پیش از عمومی کردن مخزن، مجوز انتشار داده‌ها و تصاویر را بررسی کنید. استفاده از CNN و ارزیابی گروهی از مسیرهای توسعه آینده است.
 
 </div>
-
-## Additional documentation
-- [Debugging notes](docs/DEBUGGING.md)
-- [Interview preparation (FA)](docs/INTERVIEW_FA.md)
-- [Publishing guide and LinkedIn drafts](docs/PUBLISHING_FA.md)
